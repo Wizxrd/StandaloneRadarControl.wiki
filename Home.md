@@ -1,4 +1,3 @@
-
 # **Documentation**
 
 ## **SRC Client**
@@ -7,7 +6,7 @@
 - Windows 10 or 11
 - Keyboard + Mouse
 - Internet
-- Latest version of [**.NET**](https://dotnet.microsoft.com/en-us/download)
+- Latest version of [**.NET 8.0+**](https://dotnet.microsoft.com/en-us/download)
 
 ### **Windows**
 **Window**|**Description**
